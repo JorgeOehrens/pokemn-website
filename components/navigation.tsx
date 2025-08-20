@@ -7,7 +7,7 @@ import { cn } from "@/lib/utils"
 const navigationItems = [
   { name: "Inicio", href: "/" },
   { name: "PokeGrid", href: "/pokegrid" },
-  { name: "Pokédex", href: "/pokedex" },
+  // { name: "Pokédex", href: "/pokedex" },
 ]
 
 export function Navigation() {
@@ -19,10 +19,17 @@ export function Navigation() {
         <div className="flex items-center justify-between h-16">
           <div className="flex items-center">
             <Link href="/" className="flex items-center space-x-2">
-              <div className="w-8 h-8 bg-primary-foreground rounded-full flex items-center justify-center">
-                <span className="text-primary font-bold text-sm">P</span>
+              <div className="w-8 h-8 relative">
+                <div className="w-full h-full rounded-full bg-gradient-to-b from-red-500 via-white to-white border-2 border-gray-800 relative">
+                  <div className="absolute top-0 left-0 w-full h-1/2 bg-gradient-to-b from-red-500 to-red-600 rounded-t-full"></div>
+                  <div className="absolute bottom-0 left-0 w-full h-1/2 bg-gradient-to-b from-gray-100 to-white rounded-b-full"></div>
+                  <div className="absolute top-1/2 left-0 w-full h-0.5 bg-gray-800 transform -translate-y-0.5"></div>
+                  <div className="absolute top-1/2 left-1/2 w-2 h-2 bg-white border-2 border-gray-800 rounded-full transform -translate-x-1/2 -translate-y-1/2">
+                    <div className="w-full h-full bg-gradient-to-br from-gray-200 to-white rounded-full"></div>
+                  </div>
+                </div>
               </div>
-              <span className="font-serif font-bold text-xl">PokeDex</span>
+              <span className="font-serif font-bold text-xl">Pokédex</span>
             </Link>
           </div>
 

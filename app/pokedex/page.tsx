@@ -9,7 +9,7 @@ export default function PokedexPage() {
         <div className="max-w-4xl mx-auto px-4">
           <div className="text-center mb-8">
             <h1 className="font-serif font-bold text-4xl text-foreground mb-4">Pokedex</h1>
-            <p className="text-muted-foreground text-lg">Search for any Pokemon to view detailed information</p>
+            <p className="text-muted-foreground text-lg">Busca cualquier Pokémon para ver información detallada</p>
           </div>
           <PokemonSearch />
         </div>

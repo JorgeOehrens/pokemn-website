@@ -9,14 +9,14 @@ export function HeroSection() {
 
       <div className="max-w-7xl mx-auto text-center relative z-10">
         <div className="mb-8">
-          <img
+          {/* <img
             src="/placeholder.svg?height=300&width=400"
             alt="Iconic Pokemon"
             className="mx-auto rounded-lg shadow-2xl"
-          />
+          /> */}
         </div>
 
-        <h1 className="font-serif font-black text-4xl md:text-6xl text-foreground mb-6">¡Hazte con todos!</h1>
+        <h1 className="font-serif font-black text-4xl md:text-6xl text-foreground mb-6">¡Pokémon!</h1>
 
         <p className="text-xl text-muted-foreground mb-8 max-w-2xl mx-auto leading-relaxed">
           Explora el increíble mundo Pokémon con nuestra moderna Pokédex. Descubre información detallada sobre todos tus

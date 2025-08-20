@@ -118,7 +118,7 @@ export function PokedexDetail({ pokemon, species }: PokedexDetailProps) {
 
               <div className="space-y-4">
                 <div>
-                  <h3 className="font-serif font-bold text-lg mb-2">Types</h3>
+                  <h3 className="font-serif font-bold text-lg mb-2">Tipos</h3>
                   <div className="flex gap-2">
                     {pokemon.types.map((type: any) => (
                       <Badge
@@ -149,14 +149,14 @@ export function PokedexDetail({ pokemon, species }: PokedexDetailProps) {
 
             <div className="space-y-6">
               <div>
-                <h3 className="font-serif font-bold text-lg mb-3">Description</h3>
+                <h3 className="font-serif font-bold text-lg mb-3">Descripción</h3>
                 <div className="bg-secondary/20 rounded-lg p-4 border-l-4 border-secondary">
                   <p className="text-foreground leading-relaxed">{description}</p>
                 </div>
               </div>
 
               <div>
-                <h3 className="font-serif font-bold text-lg mb-3">Base Stats</h3>
+                <h3 className="font-serif font-bold text-lg mb-3">Estadisticas </h3>
                 <div className="space-y-3">
                   {pokemon.stats.map((stat: any) => (
                     <div key={stat.stat.name} className="flex items-center gap-4">
@@ -174,7 +174,7 @@ export function PokedexDetail({ pokemon, species }: PokedexDetailProps) {
               </div>
 
               <div>
-                <h3 className="font-serif font-bold text-lg mb-3">Abilities</h3>
+                <h3 className="font-serif font-bold text-lg mb-3">Habilidades</h3>
                 <div className="flex flex-wrap gap-2">
                   {pokemon.abilities.map((ability: any) => (
                     <Badge key={ability.ability.name} variant="outline" className="capitalize">
@@ -194,12 +194,12 @@ export function PokedexDetail({ pokemon, species }: PokedexDetailProps) {
                 className={pokemon.id === 1 ? "pointer-events-none opacity-50" : ""}
               >
                 <ChevronLeft className="w-4 h-4 mr-2" />
-                Previous
+                Anterior
               </Link>
             </Button>
             <Button asChild variant="outline">
               <Link href={`/pokedex/${pokemon.id + 1}`}>
-                Next
+                Siguiente
                 <ChevronRight className="w-4 h-4 ml-2" />
               </Link>
             </Button>

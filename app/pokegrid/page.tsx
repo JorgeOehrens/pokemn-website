@@ -10,7 +10,7 @@ export default function PokeGridPage() {
           <div className="text-center mb-8">
             <h1 className="font-serif font-bold text-4xl text-foreground mb-4">Pokemon Grid</h1>
             <p className="text-muted-foreground text-lg">
-              Discover and explore all Pokemon. Click on any Pokemon to view detailed information.
+              Descubre y explora todos los Pokémon. Haz clic en cualquier Pokémon para ver información detallada.
             </p>
           </div>
           <PokemonGrid />

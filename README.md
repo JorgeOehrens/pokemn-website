@@ -1,6 +1,11 @@
 # Sitio Web de Pokémon
+Uril de sitio web : [https://pokemon-website-pi.vercel.app/](https://pokemon-website-pi.vercel.app/)
 
 Un sitio web moderno e interactivo de Pokémon construido con Next.js, mostrando datos de Pokémon desde [PokéAPI](https://pokeapi.co/).
+
+![pokem wbsite gift](https://github.com/user-attachments/assets/3aee46c2-967c-4238-baba-9c762150f8bf)
+
+
 
 ## 🌟 Características
 
@@ -10,7 +15,6 @@ Un sitio web moderno e interactivo de Pokémon construido con Next.js, mostrando
 - Sistema de favoritos
 - Estados de carga y manejo de errores
 - Diseño adaptable a dispositivos móviles
-- Soporte de temas (claro/oscuro)
 
 ## 🛠️ Tecnologías
 
